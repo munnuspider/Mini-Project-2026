@@ -79,4 +79,43 @@ and university work.
  -Can identify which assignments are outstanding, and which are overdue/due in soon
 
 
+## Persona 4
+
+Goals:
+-Make the app easier to navigate by organising features better
+-Allow students to be able to customise the app's layout, colours, widgets, etc..
+
+Why it matters:
+-It would make the app more efficient and easier to use
+
+Pain Points:
+-Spending an unnecessary amount of time trying to find what we need
+
+## User Story 4
+
+As a second year Computer Science student, I think the university app would be more efficient if the features were more organised, or if it let me tailor the features and widgets in my own personalised way. This would heavily improve my user experience of the app.
+
+> Acceptance Criteria:
+ -Students are able to organise the app themselves
+ -Frequently used features are more accessible
+
+
+## Persona 5
+
+Goals:
+-Make the app easier to use for students with different accessibility needs e.g. a feature to adjust text size
+
+Why it matters:
+-It would make the app more accessible for those who struggle to use it
+
+Pain Points:
+-Text could be too small to read for some
+-Colours could be a problem for those with colour blindness
+
+## User Story 5
+
+As a second year student, I think the university app's user experience would improve much more if the app was more accessible for those who struggle with the current design and layout, for example, I would appreciate a feature that lets me adjust the text size to my own liking.
+
+> Acceptance Criteria:
+-Features implemented which allow students to adjust the app according to their own accessibility needs
 
