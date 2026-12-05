@@ -1,0 +1,139 @@
+:root {
+    --blue: #dcefff;
+    --blue-dark: #1f4e79;
+    --grey: #f2f3f5;
+    --grey-dark: #4a4f57;
+    --red: #b3262e;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--grey);
+    color: var(--grey-dark);
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 24px 20px;
+    background: var(--white);
+}
+
+h1 {
+    margin: 0;
+    color: var(--blue-dark);
+    border-bottom: 4px solid var(--red);
+    padding-bottom: 8px;
+}
+
+h2 {
+    font-size: 1.1rem;
+}
+
+label {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+input[type="date"] {
+    font: inherit;
+    padding: 6px 10px;
+    border: 1px solid #b8bec6;
+    border-radius: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.classes li {
+    margin-bottom: 24px;
+}
+
+.classes time {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.card {
+    display: block;
+    margin: 4px 0;
+    padding: 14px 16px;
+    background: var(--blue);
+    border-left: 6px solid var(--red);
+    border-radius: 10px;
+    color: var(--blue-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card p {
+    margin: 4px 0 0;
+    color: var(--grey-dark);
+    font-weight: 400;
+}
+
+.button {
+    display: block;
+    margin: 12px 0;
+    padding: 14px;
+    background: var(--blue-dark);
+    border-radius: 10px;
+    color: var(--white);
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* Folder tabs */
+.resources li {
+    margin-bottom: 16px;
+}
+
+.resources li::before {
+    content: "";
+    display: block;
+    width: 35%;
+    height: 14px;
+    background: var(--blue);
+    border-radius: 10px 10px 0 0;
+}
+
+.resources a {
+    display: block;
+    padding: 16px;
+    background: var(--blue);
+    border-radius: 0 10px 10px 10px;
+    color: var(--blue-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card:hover,
+.button:hover,
+.resources a:hover {
+    filter: brightness(0.94);
+}
+
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 2px;
+}
+
+footer {
+    margin-top: 32px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--red);
+}
