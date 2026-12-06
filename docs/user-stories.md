@@ -119,3 +119,29 @@ As a second year student, I think the university app's user experience would imp
 > Acceptance Criteria:
 -Features implemented which allow students to adjust the app according to their own accessibility needs
 
+## Persona 6 - Xavi
+
+Goals:
+-Arrive at lectures on time or early
+-Be notified of lecture cancellations in advance to better prepare when commuting by train
+-Keep up to date with assignments
+
+Why it matters:
+-Avoids missing lecture content and allows time to prepare
+-Allows students to rearrange their schedules and adapt their travel plans
+-Improves time management and reduces stress
+
+Pain Points:
+-Timetable updates are only communicated via email, making it difficult to adapt to changes efficiently
+-Assignments are not displayed on the app, requiring a separate personal to-do list
+-Unnecessary features clutter the app and reduce its effectiveness
+
+## User Story 6 - Xavi
+
+As a second-year undergraduate Computer Science student who commutes by train, I want the university app to notify me of lecture cancellations and timetable changes, as well as allow me to keep track of assignments, so that I can manage my time effectively, plan my commute and maintain high attendance.
+
+> Acceptance Criteria:
+-Students receive notifications of lecture cancellations and timetable changes
+-Timetable changes are reflected within the app
+-Students can view upcoming assignments and their deadlines
+-Frequently used features are easily accessible without unnecessary clutter
