@@ -137,3 +137,27 @@ footer {
     font-weight: 700;
     color: var(--red);
 }
+
+button {
+    font: inherit;
+    font-weight: 600;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    background: var(--blue-dark);
+    color: var(--white);
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(0.94);
+}
+
+button:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 2px;
+}
+
+.delete {
+    background: var(--red);
+}

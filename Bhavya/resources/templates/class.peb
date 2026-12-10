@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/style.css">
+    <title>{{ session.moduleCode }}</title>
+</head>
+<body>
+    <main>
+        <h1>{{ session.moduleCode }}</h1>
+
+        <a class="button" href="#">Link to map</a>
+        <a class="button" href="#">Link to sign in</a>
+        <a class="button" href="https://minerva.leeds.ac.uk">Minerva</a>
+
+        <h2>{{ session.moduleCode }} Information</h2>
+        {% if session.lecturer %}
+        <p>Lecturer: {{ session.lecturer }}</p>
+        {% endif %}
+        <ul class="resources">
+            <li><a href="#">Slides</a></li>
+            <li><a href="#">Worksheets</a></li>
+            <li><a href="#">Tasks</a></li>
+        </ul>
+
+        <a class="button" href="/day">&larr; Back</a>
+
+        <footer>LOGO</footer>
+    </main>
+</body>
+</html>
