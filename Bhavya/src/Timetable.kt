@@ -8,7 +8,8 @@ data class ClassSession(
     val endTime: String,
     val location: String,
     val recurring: Boolean = true,
-    val lecturer: String = ""
+    val lecturer: String = "",
+    val notes: String = ""
 )
 
 val sessions = mutableListOf(
