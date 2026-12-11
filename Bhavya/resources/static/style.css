@@ -109,7 +109,8 @@ ul {
     border-radius: 10px 10px 0 0;
 }
 
-.resources a {
+.resources a,
+.resources summary {
     display: block;
     padding: 16px;
     background: var(--blue);
@@ -117,6 +118,8 @@ ul {
     color: var(--blue-dark);
     font-weight: 600;
     text-decoration: none;
+    cursor: pointer;
+    list-style: none;
 }
 
 .card:hover,
@@ -160,4 +163,12 @@ button:focus-visible {
 
 .delete {
     background: var(--red);
+}
+
+.notes {
+    white-space: pre-wrap;
+    padding: 14px 16px;
+    background: var(--grey);
+    border-radius: 10px;
+    font-family: inherit;
 }

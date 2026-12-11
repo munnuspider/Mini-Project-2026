@@ -51,8 +51,12 @@
             <label for="location">Location</label>
             <input type="text" id="location" name="location">
 
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+
             <button type="submit">Add event</button>
         </form>
+        
         </ul>
     </main>
 </body>

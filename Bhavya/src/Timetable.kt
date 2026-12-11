@@ -9,7 +9,9 @@ data class ClassSession(
     val location: String,
     val recurring: Boolean = true,
     val lecturer: String = "",
-    val notes: String = ""
+    val notes: String = "",
+    var slides: String = "",
+    var worksheets: String = ""
 )
 
 val sessions = mutableListOf(
@@ -20,7 +22,8 @@ val sessions = mutableListOf(
         startTime= "10:00",
         endTime= "11:00",
         location= "Baines Wing SR (2.06)",
-        lecturer= "Dr Natasha Chisvo"
+        lecturer= "Dr Natasha Chisvo",
+        slides = "Test slide notes"
     ),
     ClassSession(
         id = "maths-lunch",

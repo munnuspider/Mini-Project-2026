@@ -6,6 +6,9 @@ import io.ktor.server.routing.*
 import io.ktor.server.http.content.*
 import io.ktor.server.request.*
 import io.ktor.server.pebble.*
+import io.ktor.http.content.*
+import io.ktor.utils.io.*
+import io.ktor.utils.io.core.*
 
 fun Application.configureRouting() {
     routing {
@@ -32,7 +35,8 @@ fun Application.configureRouting() {
                     startTime = form["start"] ?: "",
                     endTime = form["end"] ?: "",
                     location = form["location"] ?: "",
-                    recurring = false
+                    recurring = false,
+                    notes = form["notes"] ?: ""
                 )
             )
             call.respondRedirect("/day?date=$date")
@@ -52,6 +56,28 @@ fun Application.configureRouting() {
             } else {
                 call.respondTemplate("class.peb", mapOf("session" to session))
             }
+        }
+        post("/class/{id}/upload") {
+            val id = call.parameters["id"]
+            val session = sessions.find { it.id == id } ?: return@post call.respondText("Class not found", status = io.ktor.http.HttpStatusCode.NotFound)
+            var kind = ""
+            var text = ""
+            call.receiveMultipart().forEachPart { part ->
+                when (part) {
+                    is PartData.FormItem -> if (part.name == "kind") kind = part.value
+                    is PartData.FileItem -> if (!part.originalFileName.isNullOrBlank()) {
+                        text = part.provider().readRemaining().readText()
+                    }
+                    else -> {}
+                }
+                part.dispose()
+            }
+
+            when (kind) {
+                "slides" -> session.slides = text
+                "worksheets" -> session.worksheets = text
+            }
+            call.respondRedirect("/class/$id")
         }
     }
 }

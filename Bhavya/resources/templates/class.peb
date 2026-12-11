@@ -18,9 +18,36 @@
         {% if session.lecturer %}
         <p>Lecturer: {{ session.lecturer }}</p>
         {% endif %}
+        {% if session.notes %}
+        <h2>Notes</h2>
+        <pre class="notes">{{ session.notes }}</pre>
+        {% endif %}
         <ul class="resources">
-            <li><a href="#">Slides</a></li>
-            <li><a href="#">Worksheets</a></li>
+            <li>
+            <details>
+                <summary>Slides</summary>
+                {% if session.slides %}
+                <pre class="notes">{{ session.slides }}</pre>
+                {% else %}
+                <p>No slides added yet.</p>
+                {% endif %}
+                <form action="/class/{{ session.id }}/upload" method="post" enctype="multipart/form-data">
+                    <input type="hidden" name="kind" value="slides">
+                    <input type="file" name="notesFile" accept=".md,.txt" required>
+                    <button type="submit">Upload</button>
+                </form>
+            </details>
+        </li>
+        <li>
+            <details>
+                <summary>Worksheets</summary>
+                {% if session.worksheets %}
+                <pre class="notes">{{ session.worksheets }}</pre>
+                {% else %}
+                <p>No worksheets added yet.</p>
+                {% endif %}
+            </details>
+        </li>
             <li><a href="#">Tasks</a></li>
         </ul>
 
