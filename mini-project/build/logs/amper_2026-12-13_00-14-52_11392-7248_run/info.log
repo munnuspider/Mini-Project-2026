@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:49.899 INFO  :mini-project:compileJvm  Slf4jExtensionsKt         Compiling module 'mini-project' for platform 'jvm'...
+00:53.972 INFO  :mini-project:compileJvm  KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+01:01.232 INFO  :mini-project:compileJvm  MessagesKt                Compilation successful for mini-project [jvm]

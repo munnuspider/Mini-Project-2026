@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-common\\4.2.17.Final\\netty-common-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-common\\4.2.17.Final\\netty-common-4.2.17.Final.jar": "size 820948 mtime 2026-12-13T00:15:04.0452298Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\netty-common-4.2.17.Final.jar-07d1ca3498b3524e784e8e5617b0dddbe22497c5618326fa715247a484641333-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\netty-common-4.2.17.Final.jar-07d1ca3498b3524e784e8e5617b0dddbe22497c5618326fa715247a484641333-2.4.20.abi": "size 183073 mtime 2026-12-13T00:15:07.222959Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

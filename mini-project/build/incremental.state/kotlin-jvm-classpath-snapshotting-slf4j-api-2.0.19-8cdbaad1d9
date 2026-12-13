@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\slf4j\\slf4j-api\\2.0.19\\slf4j-api-2.0.19.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\slf4j\\slf4j-api\\2.0.19\\slf4j-api-2.0.19.jar": "size 70246 mtime 2026-12-13T00:15:03.8774159Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\slf4j-api-2.0.19.jar-bfe3cbf8889ab812241416b23a166810c7056259b6313856203525ef6a81b277-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\slf4j-api-2.0.19.jar-bfe3cbf8889ab812241416b23a166810c7056259b6313856203525ef6a81b277-2.4.20.abi": "size 11890 mtime 2026-12-13T00:15:05.7785425Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

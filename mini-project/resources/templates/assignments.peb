@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/assignments.css">
+    <title>My Assignments</title>
+</head>
+
+<body>
+    <header>
+        <h1>My Assignments</h1>
+        <p>Keep track of your coursework, deadlines, and progress</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add Assignment</h2>
+
+            <form>
+                <label for="title">Assignment title</label>
+                <input type="text" id="title" name="title" required>
+
+                <label for="module">Module</label>
+                <select id="module" name="module" required>
+                    <option value="">Select a module</option>
+                    <option value="COMP2850">COMP2850</option>
+                    <option value="COMP2860">COMP2860</option>
+                    <option value="COMP2870">COMP2870</option>        
+                </select>
+
+                <label for="dueDate">Due date</label>
+                <input type="date" id="dueDate" name="dueDate" required>
+
+                <button type="submit">Add Assignment</button>
+            </form>
+    
+        </section>
+
+
+        <section>
+            <h2>Overdue Assignments</h2>
+
+            <div id="overdueAssignments">
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2850</h2>
+
+            <div id="comp2850Assignments">
+                <article class="assignment-card">
+                    <h3>Week 3 Portfolio</h3>
+                    <p>Due: 20 January 2027</p>
+                    <p class="status incomplete">Incomplete</p>
+
+                    <div class="assignment-actions">
+                        <button type="button">Mark as complete</button>
+                        <button type="button">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2860</h2>
+
+            <div id="comp2860Assignments">
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2870</h2>
+
+            <div id="comp2870Assignments">
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>

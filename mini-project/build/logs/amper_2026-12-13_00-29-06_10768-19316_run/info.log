@@ -1,0 +1,5 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:04.411 INFO  :mini-project:compileJvm  Slf4jExtensionsKt         Compiling module 'mini-project' for platform 'jvm'...
+00:16.159 INFO  :mini-project:compileJvm  MessagesKt                Compilation successful for mini-project [jvm]

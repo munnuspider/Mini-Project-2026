@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-utils-jvm\\3.6.0\\ktor-utils-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-utils-jvm\\3.6.0\\ktor-utils-jvm-3.6.0.jar": "size 397498 mtime 2026-12-13T00:15:03.6577128Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\ktor-utils-jvm-3.6.0.jar-2713627c883dac79bff04c6fdff1fb19075b711fdd04d858be99ebbebf2e1cff-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\mini-project\\build\\ic-cache\\classpath-snapshots\\ktor-utils-jvm-3.6.0.jar-2713627c883dac79bff04c6fdff1fb19075b711fdd04d858be99ebbebf2e1cff-2.4.20.abi": "size 48516 mtime 2026-12-13T00:15:06.4825912Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
