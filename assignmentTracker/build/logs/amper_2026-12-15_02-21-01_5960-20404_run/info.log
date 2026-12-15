@@ -1,0 +1,5 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:03.956 INFO  :assignmentTracker:compileJvm Slf4jExtensionsKt         Compiling module 'assignmentTracker' for platform 'jvm'...
+00:14.399 INFO  :assignmentTracker:compileJvm MessagesKt                Compilation successful for assignmentTracker [jvm]

@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-call-logging-jvm\\3.6.0\\ktor-server-call-logging-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-call-logging-jvm\\3.6.0\\ktor-server-call-logging-jvm-3.6.0.jar": "size 55052 mtime 2026-12-15T01:38:16.2059371Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-server-call-logging-jvm-3.6.0.jar-27a6fec73c8d2e773d1bfb356a9905af16ca594b41b5c8cd00235daebb8fcf51-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-server-call-logging-jvm-3.6.0.jar-27a6fec73c8d2e773d1bfb356a9905af16ca594b41b5c8cd00235daebb8fcf51-2.4.20.abi": "size 5660 mtime 2026-12-15T01:38:29.149354Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

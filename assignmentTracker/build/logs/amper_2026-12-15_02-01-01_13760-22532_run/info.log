@@ -1,0 +1,7 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:04.672 INFO  :assignmentTracker:compileJvm Slf4jExtensionsKt         Compiling module 'assignmentTracker' for platform 'jvm'...
+00:14.444 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:58:39: Unresolved reference 'LocalDate'.
+00:14.446 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:58:39: Unresolved reference 'LocalDate'.
+00:14.626 ERROR                           MainKt                    Task ':assignmentTracker:compileJvm' failed: Kotlin compilation failed with 1 errors (see above)

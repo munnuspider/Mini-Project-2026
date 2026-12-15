@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-pebble-jvm\\3.6.0\\ktor-server-pebble-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-server-pebble-jvm\\3.6.0\\ktor-server-pebble-jvm-3.6.0.jar": "size 11183 mtime 2026-12-13T00:15:03.3636356Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-server-pebble-jvm-3.6.0.jar-430df4bd128ad499e75eee21b890fbe200c843d03dd990dd1de530d43b608e90-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-server-pebble-jvm-3.6.0.jar-430df4bd128ad499e75eee21b890fbe200c843d03dd990dd1de530d43b608e90-2.4.20.abi": "size 1120 mtime 2026-12-15T01:38:09.4031405Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

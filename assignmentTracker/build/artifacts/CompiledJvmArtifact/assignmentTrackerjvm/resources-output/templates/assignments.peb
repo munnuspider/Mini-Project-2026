@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/assignments.css">
+    <title>My Assignments</title>
+</head>
+
+<body>
+    <header>
+        <h1>My Assignments</h1>
+        <p>Keep track of your coursework, deadlines, and progress</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add Assignment</h2>
+
+            <form action="/assignments/add" method="post">
+                <label for="title">Assignment title</label>
+                <input type="text" id="title" name="title" required>
+
+                <label for="module">Module</label>
+                <select id="module" name="module" required>
+                    <option value="">Select a module</option>
+                    <option value="COMP2850">COMP2850</option>
+                    <option value="COMP2860">COMP2860</option>
+                    <option value="COMP2870">COMP2870</option>        
+                </select>
+
+                <label for="dueDate">Due date</label>
+                <input type="date" id="dueDate" name="dueDate" required>
+
+                <button type="submit">Add Assignment</button>
+            </form>
+    
+        </section>
+
+
+        <section>
+            <h2>Overdue Assignments</h2>
+
+            <div id="overdueAssignments">
+                {% for assignment in overdueAssignments %}
+                    <article class="assignment-card">
+                        <h3>{{ assignment.title }}</h3>
+                        <p>Module: {{ assignment.module }}</p>
+                        <p>Due: {{ assignment.dueDate }}</p>
+                        <p class="status incomplete">Overdue</p>
+                    </article>
+                {% endfor %}
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2850</h2>
+
+            <div id="comp2850Assignments">
+                {% for assignment in assignments %}
+                    {% if assignment.module == "COMP2850" %}
+                        <article class="assignment-card">
+                            <h3>{{ assignment.title }}</h3>
+                            <p>Due: {{ assignment.dueDate }}</p>
+
+                            {% if assignment.completed %}
+                                <p class="status completed">Completed</p>
+                            {% else %}
+                                <p class="status incomplete">Incomplete</p>
+                            {% endif %}
+
+                            <form action="/assignments/delete/{{ assignment.id }}" method="post">
+                                <button type="submit" class="delete">Delete</button>
+                            </form>
+                        </article>
+                    {% endif %}
+                {% endfor %}
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2860</h2>
+
+            <div id="comp2860Assignments">
+                {% for assignment in assignments %}
+                    {% if assignment.module == "COMP2860" %}
+                        <article class="assignment-card">
+                            <h3>{{ assignment.title }}</h3>
+                            <p>Due: {{ assignment.dueDate }}</p>
+
+                            {% if assignment.completed %}
+                                <p class="status completed">Completed</p>
+                            {% else %}
+                                <p class="status incomplete">Incomplete</p>
+                            {% endif %}
+                            
+                             <form action="/assignments/delete/{{ assignment.id }}" method="post">
+                                <button type="submit" class="delete">Delete</button>
+                            </form>
+                        </article>
+                    {% endif %}
+                {% endfor %}
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>COMP2870</h2>
+
+            <div id="comp2870Assignments">
+            {% for assignment in assignments %}
+                    {% if assignment.module == "COMP2870" %}
+                        <article class="assignment-card">
+                            <h3>{{ assignment.title }}</h3>
+                            <p>Due: {{ assignment.dueDate }}</p>
+
+                            {% if assignment.completed %}
+                                <p class="status completed">Completed</p>
+                            {% else %}
+                                <p class="status incomplete">Incomplete</p>
+                            {% endif %}
+
+                            <form action="/assignments/delete/{{ assignment.id }}" method="post">
+                                <button type="submit" class="delete">Delete</button>
+                            </form>
+                        </article>
+                    {% endif %}
+                {% endfor %}
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>

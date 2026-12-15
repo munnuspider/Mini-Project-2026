@@ -1,0 +1,23 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\application.yaml": "size 155 mtime 2026-12-13T00:10:47.6498165Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\logback.xml": "size 425 mtime 2026-12-13T00:10:47.6588165Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\static\\assignments.css": "size 2920 mtime 2026-12-12T23:48:47.5449252Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\templates\\assignments.peb": "size 2441 mtime 2026-12-15T01:36:27.9440729Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\templates\\pebble-index.html": "size 76 mtime 2026-12-13T00:10:47.6709773Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\assignmentTrackerjvm-resources-output-8122d3ff9ef8c6d722ec2ba33ec3ff69ba4b5e7f32877a3ff87b038437ceae79-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\assignmentTrackerjvm-resources-output-8122d3ff9ef8c6d722ec2ba33ec3ff69ba4b5e7f32877a3ff87b038437ceae79-2.4.20.abi": "size 4 mtime 2026-12-15T01:38:28.4557689Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

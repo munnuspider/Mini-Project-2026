@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-native-epoll\\4.2.17.Final\\netty-transport-native-epoll-4.2.17.Final.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\netty\\netty-transport-native-epoll\\4.2.17.Final\\netty-transport-native-epoll-4.2.17.Final.jar": "size 7196 mtime 2026-12-13T00:15:04.0837024Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\netty-transport-native-epoll-4.2.17.Final.jar-b622387fcced74d6d337bab88e1b0390ee12cde4c47991d7f3ca334675951203-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\netty-transport-native-epoll-4.2.17.Final.jar-b622387fcced74d6d337bab88e1b0390ee12cde4c47991d7f3ca334675951203-2.4.20.abi": "size 4 mtime 2026-12-15T01:38:10.2419781Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

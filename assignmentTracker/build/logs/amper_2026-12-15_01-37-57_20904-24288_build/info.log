@@ -1,0 +1,9 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+01:04.005 INFO  :assignmentTracker:compileJvm Slf4jExtensionsKt         Compiling module 'assignmentTracker' for platform 'jvm'...
+01:10.177 INFO  :assignmentTracker:compileJvm KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+01:23.402 INFO  :assignmentTracker:compileJvm MessagesKt                Compilation successful for assignmentTracker [jvm]
+01:23.615 INFO  :assignmentTracker:compileJvmTest Slf4jExtensionsKt         Compiling module 'assignmentTracker' for platform 'jvm'...
+01:25.267 INFO  :assignmentTracker:compileJvmTest KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+01:27.603 INFO  :assignmentTracker:compileJvmTest MessagesKt                Compilation successful for assignmentTracker [jvm tests]

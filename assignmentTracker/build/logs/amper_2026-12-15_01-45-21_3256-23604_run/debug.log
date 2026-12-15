@@ -1,0 +1,161 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:02.680 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\libs.versions.toml
+00:02.742 DEBUG                           MockProjectInitializer$DebugLogger INFO: null: java.lang.ExceptionInInitializerError
+	at com.intellij.DynamicBundle.getParent(DynamicBundle.java:152)
+	at com.intellij.DynamicBundle.resolveBundleOrder(DynamicBundle.java:165)
+	at com.intellij.DynamicBundle.resolveResourceBundle(DynamicBundle.java:123)
+	at com.intellij.DynamicBundle.lambda$findBundle$2(DynamicBundle.java:83)
+	at java.base/java.util.concurrent.ConcurrentMap.computeIfAbsent(Unknown Source)
+	at com.intellij.DynamicBundle.findBundle(DynamicBundle.java:82)
+	at com.intellij.AbstractBundle.getResourceBundle$lambda$0(AbstractBundle.kt:162)
+	at com.intellij.AbstractBundle$Companion.resolveResourceBundleWithFallback(AbstractBundle.kt:86)
+	at com.intellij.AbstractBundle.getResourceBundle(AbstractBundle.kt:161)
+	at com.intellij.AbstractBundle.getMessage(AbstractBundle.kt:112)
+	at com.intellij.analysis.AnalysisBundle.message(AnalysisBundle.java:20)
+	at com.intellij.lang.parser.GeneratedParserUtilBase.reportError(GeneratedParserUtilBase.java:772)
+	at com.intellij.lang.parser.GeneratedParserUtilBase.exit_section_impl_(GeneratedParserUtilBase.java:563)
+	at com.intellij.lang.parser.GeneratedParserUtilBase.exit_section_(GeneratedParserUtilBase.java:500)
+	at com.intellij.lang.parser.GeneratedParserUtilBase.exit_section_(GeneratedParserUtilBase.java:477)
+	at org.toml.lang.parse.TomlParser.ArrayTableHeader(TomlParser.java:163)
+	at org.toml.lang.parse.TomlParser.ArrayTable(TomlParser.java:136)
+	at org.toml.lang.parse.TomlParser.FileForm(TomlParser.java:238)
+	at org.toml.lang.parse.TomlParser.File(TomlParser.java:225)
+	at org.toml.lang.parse.TomlParser.parse_root_(TomlParser.java:35)
+	at org.toml.lang.parse.TomlParser.parse_root_(TomlParser.java:31)
+	at org.toml.lang.parse.TomlParser.parseLight(TomlParser.java:26)
+	at org.toml.lang.parse.TomlParser.parse(TomlParser.java:18)
+	at com.intellij.psi.tree.ILazyParseableElementType.doParseContents(ILazyParseableElementType.java:65)
+	at com.intellij.psi.tree.IFileElementType.parseContents(IFileElementType.java:38)
+	at com.intellij.psi.impl.source.tree.LazyParseableElement.lambda$ensureParsed$2(LazyParseableElement.java:183)
+	at com.intellij.psi.impl.DebugUtil.performPsiModification(DebugUtil.java:589)
+	at com.intellij.psi.impl.source.tree.LazyParseableElement.ensureParsed(LazyParseableElement.java:182)
+	at com.intellij.psi.impl.source.tree.LazyParseableElement.getFirstChildNode(LazyParseableElement.java:234)
+	at com.intellij.psi.impl.source.tree.LazyParseableElement.getFirstChildNode(LazyParseableElement.java:25)
+	at com.intellij.psi.impl.source.tree.SharedImplUtil.getFirstChild(SharedImplUtil.java:41)
+	at com.intellij.psi.impl.source.PsiFileImpl.getFirstChild(PsiFileImpl.java:907)
+	at com.intellij.psi.util.PsiTreeUtil.getChildrenOfTypeAsList(PsiTreeUtil.java:492)
+	at org.jetbrains.amper.frontend.catalogs.Gradle_catalogKt.findTableOrNull(gradle-catalog.kt:128)
+	at org.jetbrains.amper.frontend.catalogs.Gradle_catalogKt.parseCatalogLibraries(gradle-catalog.kt:76)
+	at org.jetbrains.amper.frontend.catalogs.Gradle_catalogKt.parseGradleVersionCatalog(gradle-catalog.kt:65)
+	at org.jetbrains.amper.frontend.project.StandaloneAmperProjectContext.projectVersionsCatalog_delegate$lambda$0(StandaloneAmperProjectContext.kt:57)
+	at kotlin.SynchronizedLazyImpl.getValue(LazyJVM.kt:86)
+	at org.jetbrains.amper.frontend.project.StandaloneAmperProjectContext.getProjectVersionsCatalog(StandaloneAmperProjectContext.kt:53)
+	at org.jetbrains.amper.frontend.aomBuilder.BuildKt.doReadProjectModel(build.kt:106)
+	at org.jetbrains.amper.frontend.aomBuilder.BuildKt.doReadProjectModel$default(build.kt:93)
+	at org.jetbrains.amper.frontend.aomBuilder.BuildKt.readProjectModel(build.kt:87)
+	at org.jetbrains.amper.cli.project.ProjectKt$preparePluginsAndReadModel$$inlined$use$3.invokeSuspend(tracing.kt:102)
+	at org.jetbrains.amper.cli.project.ProjectKt$preparePluginsAndReadModel$$inlined$use$3.invoke(tracing.kt)
+	at org.jetbrains.amper.cli.project.ProjectKt$preparePluginsAndReadModel$$inlined$use$3.invoke(tracing.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at org.jetbrains.amper.cli.project.ProjectKt.preparePluginsAndReadModel(project.kt:97)
+	at org.jetbrains.amper.cli.commands.RunCommand.run(RunCommand.kt:201)
+	at org.jetbrains.amper.cli.commands.AmperProjectAwareCommand.run(AmperProjectAwareCommand.kt:31)
+	at org.jetbrains.amper.cli.MainKt$mainWithTelemetry$$inlined$use$2.invokeSuspend(tracing.kt:105)
+	at org.jetbrains.amper.cli.MainKt$mainWithTelemetry$$inlined$use$2.invoke(tracing.kt)
+	at org.jetbrains.amper.cli.MainKt$mainWithTelemetry$$inlined$use$2.invoke(tracing.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at org.jetbrains.amper.cli.MainKt.mainWithTelemetry(main.kt:206)
+	at org.jetbrains.amper.cli.MainKt.access$mainWithTelemetry(main.kt:1)
+	at org.jetbrains.amper.cli.MainKt$main$2$2.invokeSuspend(main.kt:80)
+	at org.jetbrains.amper.cli.MainKt$main$2$2.invoke(main.kt)
+	at org.jetbrains.amper.cli.MainKt$main$2$2.invoke(main.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.CoroutineScopeKt.coroutineScope(CoroutineScope.kt:848)
+	at org.jetbrains.amper.cli.MainKt$main$$inlined$use$1.invokeSuspend(tracing.kt:114)
+	at org.jetbrains.amper.cli.MainKt$main$$inlined$use$1.invoke(tracing.kt)
+	at org.jetbrains.amper.cli.MainKt$main$$inlined$use$1.invoke(tracing.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at org.jetbrains.amper.cli.MainKt.main(main.kt:202)
+	at org.jetbrains.amper.cli.MainKt$main$3.invoke(main.kt)
+	at org.jetbrains.amper.cli.MainKt$main$3.invoke(main.kt)
+	at kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt$createCoroutineUnintercepted$$inlined$createCoroutineFromSuspendFunction$IntrinsicsKt__IntrinsicsJvmKt$1.invokeSuspend(IntrinsicsJvm.kt:271)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlin.coroutines.ContinuationKt.startCoroutine(Continuation.kt:115)
+	at kotlin.coroutines.jvm.internal.RunSuspendKt.runSuspend(RunSuspend.kt:19)
+	at org.jetbrains.amper.cli.MainKt.main(main.kt)
+Caused by: java.lang.reflect.InaccessibleObjectException: Unable to make protected void java.util.ResourceBundle.setParent(java.util.ResourceBundle) accessible: module java.base does not "opens java.util" to unnamed module @4a3631f8
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(Unknown Source)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Unknown Source)
+	at java.base/java.lang.reflect.Method.setAccessible(Unknown Source)
+	at com.intellij.DynamicBundle$DynamicBundleInternal.<clinit>(DynamicBundle.java:223)
+	... 82 more
+00:02.747 DEBUG                           MockProjectInitializer$DebugLogger No bundles found in: localization//messages/AnalysisBundle
+00:02.789 DEBUG                           MockProjectInitializer$DebugLogger Loaded text for file C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\module.yaml
+00:03.393 DEBUG :assignmentTracker:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies assignmentTracker -- main -- ch.qos.logback:logback-classic:1.6.3 io.ktor:ktor-bom:3.6.0 io.ktor:ktor-server-config-yaml:3.6.0 io.ktor:ktor-server-core:3.6.0 io.ktor:ktor-server-netty:3.6.0 io.ktor:ktor-server-pebble:3.6.0 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 org.xerial:sqlite-jdbc:3.55.0.0 -- resolvePlatform=jvm nativeTarget=null wasmTarget=null
+00:03.417 DEBUG provideJdk25-auto-distributions-any JdkProvider               JAVA_HOME is not set (or empty). The Kotlin Toolchain will provision a JDK instead.
+00:03.454 DEBUG provideKotlinToolchains2.4.20 IncrementalCache          [inc] 'resolve-org.jetbrains.kotlin-kotlin-build-tools-impl-2.4.20' is up-to-date according to state file at 'C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\incremental.state\resolve-org.jetbrains.kotlin-kotlin-build-tools-im-c158279dfa'
+00:03.473 DEBUG :assignmentTracker:resolveDependenciesJvm IncrementalCache          [inc] 'assignmentTracker:jvm:main' is up-to-date according to state file at 'C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\incremental.state\assignmentTracker_jvm_main-22a91467c7'
+00:03.592 DEBUG :assignmentTracker:resolveDependenciesJvm ResolveExternalDependenciesTask$Companion resolve dependencies assignmentTracker -- main -- ch.qos.logback:logback-classic:1.6.3 io.ktor:ktor-bom:3.6.0 io.ktor:ktor-server-config-yaml:3.6.0 io.ktor:ktor-server-core:3.6.0 io.ktor:ktor-server-netty:3.6.0 io.ktor:ktor-server-pebble:3.6.0 org.jetbrains.kotlin:kotlin-stdlib:2.4.20 org.xerial:sqlite-jdbc:3.55.0.0 -- resolvePlatform=JVM nativeTarget=null
+wasmTarget=null
+https://repo1.maven.org/maven2 https://maven.google.com resolved to:
+  .m2.cache\ch\qos\logback\logback-classic\1.6.3\logback-classic-1.6.3.jar
+  .m2.cache\org\xerial\sqlite-jdbc\3.55.0.0\sqlite-jdbc-3.55.0.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib\2.4.20\kotlin-stdlib-2.4.20.jar
+  .m2.cache\io\ktor\ktor-server-config-yaml-jvm\3.6.0\ktor-server-config-yaml-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-server-core-jvm\3.6.0\ktor-server-core-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-server-netty-jvm\3.6.0\ktor-server-netty-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-server-pebble-jvm\3.6.0\ktor-server-pebble-jvm-3.6.0.jar
+  .m2.cache\ch\qos\logback\logback-core\1.6.3\logback-core-1.6.3.jar
+  .m2.cache\org\slf4j\slf4j-api\2.0.19\slf4j-api-2.0.19.jar
+  .m2.cache\org\jetbrains\annotations\23.0.0\annotations-23.0.0.jar
+  .m2.cache\com\typesafe\config\1.4.9\config-1.4.9.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-reflect\2.3.21\kotlin-reflect-2.3.21.jar
+  .m2.cache\io\netty\netty-codec\4.2.17.Final\netty-codec-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-http2\4.2.17.Final\netty-codec-http2-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-http3\4.2.17.Final\netty-codec-http3-4.2.17.Final.jar
+  .m2.cache\org\eclipse\jetty\alpn\alpn-api\1.1.3.v20160715\alpn-api-1.1.3.v20160715.jar
+  .m2.cache\io\netty\netty-transport-native-kqueue\4.2.17.Final\netty-transport-native-kqueue-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-transport-native-epoll\4.2.17.Final\netty-transport-native-epoll-4.2.17.Final.jar
+  .m2.cache\io\pebbletemplates\pebble\4.1.2\pebble-4.1.2.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-coroutines-core-jvm\1.11.0\kotlinx-coroutines-core-jvm-1.11.0.jar
+  .m2.cache\net\mamoe\yamlkt\yamlkt-jvm\0.13.0\yamlkt-jvm-0.13.0.jar
+  .m2.cache\io\ktor\ktor-utils-jvm\3.6.0\ktor-utils-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-http-jvm\3.6.0\ktor-http-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-serialization-jvm\3.6.0\ktor-serialization-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-events-jvm\3.6.0\ktor-events-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-http-cio-jvm\3.6.0\ktor-http-cio-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-websockets-jvm\3.6.0\ktor-websockets-jvm-3.6.0.jar
+  .m2.cache\io\netty\netty-common\4.2.17.Final\netty-common-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-buffer\4.2.17.Final\netty-buffer-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-transport\4.2.17.Final\netty-transport-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-base\4.2.17.Final\netty-codec-base-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-compression\4.2.17.Final\netty-codec-compression-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-protobuf\4.2.17.Final\netty-codec-protobuf-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-marshalling\4.2.17.Final\netty-codec-marshalling-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-handler\4.2.17.Final\netty-handler-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-http\4.2.17.Final\netty-codec-http-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-transport-native-unix-common\4.2.17.Final\netty-transport-native-unix-common-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-resolver\4.2.17.Final\netty-resolver-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-codec-classes-quic\4.2.17.Final\netty-codec-classes-quic-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-transport-classes-kqueue\4.2.17.Final\netty-transport-classes-kqueue-4.2.17.Final.jar
+  .m2.cache\io\netty\netty-transport-classes-epoll\4.2.17.Final\netty-transport-classes-epoll-4.2.17.Final.jar
+  .m2.cache\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk8\1.8.0\kotlin-stdlib-jdk8-1.8.0.jar
+  .m2.cache\com\google\protobuf\protobuf-java\3.25.9\protobuf-java-3.25.9.jar
+  .m2.cache\com\google\protobuf\nano\protobuf-javanano\3.0.0-alpha-7\protobuf-javanano-3.0.0-alpha-7.jar
+  .m2.cache\org\jboss\marshalling\jboss-marshalling\2.3.0\jboss-marshalling-2.3.0.jar
+  .m2.cache\org\jetbrains\kotlin\kotlin-stdlib-jdk7\1.8.0\kotlin-stdlib-jdk7-1.8.0.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-serialization-core-jvm\1.11.0\kotlinx-serialization-core-jvm-1.11.0.jar
+  .m2.cache\io\ktor\ktor-io-jvm\3.6.0\ktor-io-jvm-3.6.0.jar
+  .m2.cache\io\ktor\ktor-network-jvm\3.6.0\ktor-network-jvm-3.6.0.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-io-core-jvm\0.9.1\kotlinx-io-core-jvm-0.9.1.jar
+  .m2.cache\org\jetbrains\kotlinx\kotlinx-io-bytestring-jvm\0.9.1\kotlinx-io-bytestring-jvm-0.9.1.jar
+00:03.642 DEBUG provideJdk25-auto-distributions-any IncrementalCache          [inc] 'jdk-provisioning_{"majorVersion":25}' is up-to-date according to state file at 'C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\incremental.state\jdk-provisioning___majorVersion__25_-a1d432fb5a'
+00:03.665 DEBUG :assignmentTracker:compileJvm JvmCompileTask            compile assignmentTracker -- main
+00:03.725 DEBUG :assignmentTracker:compileJvm IncrementalCache          [inc] ':assignmentTracker:compileJvm' is up-to-date according to state file at 'C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\incremental.state\_assignmentTracker_compileJvm-c82210261d'
+00:03.768 DEBUG :assignmentTracker:jarJvm IncrementalCache          [inc] ':assignmentTracker:jarJvm' is up-to-date according to state file at 'C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\incremental.state\_assignmentTracker_jarJvm-3196f7d567'
+00:03.805 DEBUG :assignmentTracker:runJvm ProcessRunner             [cmd] C:\Users\aaish\AppData\Local\JetBrains\Kotlin\extract.cache\27a5a85f3b-OpenJDK25U-jdk_x64_windows_hotspot_25.0.5.1_2.zip.893ba8.d\jdk-25.0.5.1+2\bin\java.exe @C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\build\temp\java-args-13525323325296029043.txt

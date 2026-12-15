@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-http-cio-jvm\\3.6.0\\ktor-http-cio-jvm-3.6.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\io\\ktor\\ktor-http-cio-jvm\\3.6.0\\ktor-http-cio-jvm-3.6.0.jar": "size 134494 mtime 2026-12-13T00:15:03.3766344Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-http-cio-jvm-3.6.0.jar-8f5543e33c63d178896279dac6fd90677493b4a2664a22e5089b721082f1d164-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\ktor-http-cio-jvm-3.6.0.jar-8f5543e33c63d178896279dac6fd90677493b4a2664a22e5089b721082f1d164-2.4.20.abi": "size 13033 mtime 2026-12-15T01:38:11.1778272Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

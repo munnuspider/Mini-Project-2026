@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apiguardian\\apiguardian-api\\1.1.2\\apiguardian-api-1.1.2.jar": "size 6806 mtime 2026-10-08T13:14:47.0592311Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\apiguardian-api-1.1.2.jar-c08c67cf7d30783f577dbb8e2ec4822cc8af87cbf8219a7f83b7b7dfd957a37c-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\apiguardian-api-1.1.2.jar-c08c67cf7d30783f577dbb8e2ec4822cc8af87cbf8219a7f83b7b7dfd957a37c-2.4.20.abi": "size 426 mtime 2026-12-15T01:38:28.7673418Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

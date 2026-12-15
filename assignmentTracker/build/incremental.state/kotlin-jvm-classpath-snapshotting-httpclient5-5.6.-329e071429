@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apache\\httpcomponents\\client5\\httpclient5\\5.6.4\\httpclient5-5.6.4.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\apache\\httpcomponents\\client5\\httpclient5\\5.6.4\\httpclient5-5.6.4.jar": "size 1057058 mtime 2026-12-15T01:38:16.6714935Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\httpclient5-5.6.4.jar-08d3f042d47637fc225acaeb2dcb444ae64b89d83c200f710c240d87b31bc5cc-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\httpclient5-5.6.4.jar-08d3f042d47637fc225acaeb2dcb444ae64b89d83c200f710c240d87b31bc5cc-2.4.20.abi": "size 191837 mtime 2026-12-15T01:38:29.3888046Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

@@ -1,0 +1,29 @@
+Kotlin Toolchain version 0.14.0 (95a1580, 2026-11-16)
+running on Windows 11 10.0 jvm arch amd64
+
+00:10.757 INFO  :assignmentTracker:compileJvm Slf4jExtensionsKt         Compiling module 'assignmentTracker' for platform 'jvm'...
+00:31.193 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:9: Syntax error: Expecting member declaration.
+00:31.196 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:9: Syntax error: Expecting member declaration.
+00:31.203 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:13: Syntax error: Expecting member declaration.
+00:31.204 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:13: Syntax error: Expecting member declaration.
+00:31.221 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:14: Syntax error: Expecting member declaration.
+00:31.221 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:14: Syntax error: Expecting member declaration.
+00:31.353 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:15: Syntax error: Expecting member declaration.
+00:31.391 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:15: Syntax error: Expecting member declaration.
+00:31.423 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:39: Syntax error: Expecting member declaration.
+00:31.423 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:39: Syntax error: Expecting member declaration.
+00:31.434 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:40: Syntax error: Expecting member declaration.
+00:31.434 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:40: Syntax error: Expecting member declaration.
+00:31.438 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:42: Syntax error: Expecting member declaration.
+00:31.438 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:42: Syntax error: Expecting member declaration.
+00:31.448 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:79:42: Function declaration must have a name.
+00:31.448 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:79:42: Function declaration must have a name.
+00:31.454 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:80:22: Unresolved reference 'call'.
+00:31.454 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:80:22: Unresolved reference 'call'.
+00:31.464 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:80:45: Unresolved reference 'toIntOrNull' on receiver of type 'MatchGroup'.
+00:31.465 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:80:45: Unresolved reference 'toIntOrNull' on receiver of type 'MatchGroup'.
+00:31.469 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:83:43: Argument type mismatch: actual type is 'Any', but 'Int' was expected.
+00:31.469 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:83:43: Argument type mismatch: actual type is 'Any', but 'Int' was expected.
+00:31.473 ERROR :assignmentTracker:compileJvm LoggingProblemReporter    C:\Users\aaish\Documents\Mini-Project-2026\assignmentTracker\src\Database.kt:86:13: Unresolved reference 'call'.
+00:31.473 ERROR :assignmentTracker:compileJvm KotlinBuildToolsApiKt     C:/Users/aaish/Documents/Mini-Project-2026/assignmentTracker/src/Database.kt:86:13: Unresolved reference 'call'.
+00:31.611 ERROR                           MainKt                    Task ':assignmentTracker:compileJvm' failed: Kotlin compilation failed with 12 errors (see above)

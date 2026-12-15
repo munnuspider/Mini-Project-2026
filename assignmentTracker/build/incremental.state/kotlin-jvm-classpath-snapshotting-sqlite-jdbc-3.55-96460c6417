@@ -1,0 +1,19 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {},
+    "inputFiles": [
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\xerial\\sqlite-jdbc\\3.55.0.0\\sqlite-jdbc-3.55.0.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\xerial\\sqlite-jdbc\\3.55.0.0\\sqlite-jdbc-3.55.0.0.jar": "size 12391510 mtime 2026-12-15T01:38:07.6035777Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\sqlite-jdbc-3.55.0.0.jar-58a47feb09edafdc33f77cf75a87de825ed8fa915af4e0f9146d5ff33b640056-2.4.20.abi"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\ic-cache\\classpath-snapshots\\sqlite-jdbc-3.55.0.0.jar-58a47feb09edafdc33f77cf75a87de825ed8fa915af4e0f9146d5ff33b640056-2.4.20.abi": "size 30646 mtime 2026-12-15T01:38:09.3425604Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}

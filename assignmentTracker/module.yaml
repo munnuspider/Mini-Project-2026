@@ -1,0 +1,17 @@
+
+product: jvm/app
+
+dependencies:
+  - $ktor.server.config.yaml
+  - $ktor.server.core
+  - $ktor.server.netty
+  - $ktor.server.pebble
+  - $libs.logback.classic
+  - org.xerial:sqlite-jdbc:3.55.0.0
+
+test-dependencies:
+  - $ktor.server.testHost
+
+settings:
+  ktor: enabled
+

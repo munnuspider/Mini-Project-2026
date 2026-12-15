@@ -1,0 +1,40 @@
+{
+    "codeVersion": "0.14.0",
+    "inputValues": {
+        "inputDirsDestPaths": "[., .]",
+        "jarConfig": "{\"mainClassFqn\":\"com.example.MainKt\"}",
+        "outputJarPath": "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\tasks\\_assignmentTracker_jarJvm\\assignmentTracker-jvm.jar"
+    },
+    "inputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\META-INF\\assignmentTracker.kotlin_module": "size 68 mtime 2026-12-15T02:21:13.2544344Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\Assignment.class": "size 4434 mtime 2026-12-15T02:13:41.6353625Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\Database.class": "size 5306 mtime 2026-12-15T02:13:41.6363645Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\MainKt.class": "size 777 mtime 2026-12-15T02:13:41.6432236Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\PebbleKt.class": "size 2573 mtime 2026-12-15T02:13:41.6363645Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\PebbleUser.class": "size 2713 mtime 2026-12-15T02:13:41.6377544Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt$configureRouting$1$1.class": "size 3565 mtime 2026-12-15T02:21:13.2499386Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt$configureRouting$1$2.class": "size 6022 mtime 2026-12-15T02:21:13.250938Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt$configureRouting$1$3.class": "size 7569 mtime 2026-12-15T02:21:13.2521877Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt$configureRouting$1$4.class": "size 7113 mtime 2026-12-15T02:21:13.2526949Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt$configureRouting$1$5.class": "size 4168 mtime 2026-12-15T02:21:13.2539284Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\kotlin-output\\com\\example\\RoutingKt.class": "size 2899 mtime 2026-12-15T02:21:13.2489398Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\application.yaml": "size 155 mtime 2026-12-13T00:10:47.6498165Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\logback.xml": "size 425 mtime 2026-12-13T00:10:47.6588165Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\static\\assignments.css": "size 2920 mtime 2026-12-12T23:48:47.5449252Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\templates\\assignments.peb": "size 5110 mtime 2026-12-15T02:24:21.0699993Z",
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\artifacts\\CompiledJvmArtifact\\assignmentTrackerjvm\\resources-output\\templates\\pebble-index.html": "size 76 mtime 2026-12-13T00:10:47.6709773Z"
+    },
+    "outputValues": {},
+    "outputFiles": [
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\tasks\\_assignmentTracker_jarJvm\\assignmentTracker-jvm.jar"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\aaish\\Documents\\Mini-Project-2026\\assignmentTracker\\build\\tasks\\_assignmentTracker_jarJvm\\assignmentTracker-jvm.jar": "size 27131 mtime 2026-12-15T02:24:43.4524171Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
